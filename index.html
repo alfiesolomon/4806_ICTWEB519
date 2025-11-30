@@ -1,0 +1,200 @@
+/* General Reset and Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    background-color: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+}
+
+header img {
+    max-height: 80px; /* Placeholder for Computer Force Logo */
+}
+
+/* Sticky Menu */
+nav {
+    background-color: #333;
+    overflow: hidden;
+    position: -webkit-sticky; /* Safari */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #111;
+}
+
+/* Search Bar (Right Aligned) */
+.search-container {
+    float: right;
+}
+
+.search-container input[type=text] {
+    padding: 6px;
+    margin-top: 8px;
+    font-size: 17px;
+    border: none;
+}
+
+.search-container button {
+    float: right;
+    padding: 6px 10px;
+    margin-top: 8px;
+    margin-right: 16px;
+    background: #ddd;
+    font-size: 17px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Main Layout Container */
+.container {
+    display: flex;
+    flex-wrap: wrap; /* Responsive wrap */
+    width: 100%;
+}
+
+/* Main Content Section (80%) */
+main {
+    flex: 80%;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Aside Section (20%) */
+aside {
+    flex: 20%;
+    background-color: #f9f9f9;
+    padding: 20px;
+    box-sizing: border-box;
+    border-left: 1px solid #ddd;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #ddd;
+    margin-top: 20px;
+}
+
+/* Responsive Layout */
+@media screen and (max-width: 700px) {
+    .container {
+        flex-direction: column;
+    }
+    main, aside {
+        flex: 100%;
+    }
+}
+
+/* Task Specific Styles */
+h2 { color: #333; }
+.cart-table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+.cart-table td { border: 1px solid #ccc; padding: 5px; }
+.checkout-btn { width: 100%; padding: 10px; background-color: #4CAF50; color: white; border: none; cursor: pointer; }
+
+/* Design 2 Split Screen Specifics */
+.split-container {
+    display: flex;
+    width: 100%;
+}
+.split {
+    flex: 50%;
+    padding: 10px;
+    text-align: center;
+}
+.split img {
+    width: 100%;
+    height: auto;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UX Design Predictions - Daniel Ramos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Computer Force Logo">
+        <h1>Developing web pages for task 2 activity</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="design1.html">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Design Predictions</a></li>
+        </ul>
+        <div class="search-container">
+            <input type="text" placeholder="Search...">
+            <button type="submit">Search</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main>
+            <h2>10 UX Design Predictions For 2018</h2>
+            <p>We're living in a time when design and user experience have never mattered more. The past decade of change shows us that design must constantly adapt as a discipline in order to meet user needs.</p>
+            
+            <img src="prediction.jpg" alt="VR Headset Design" style="width:100%; max-width:600px;">
+            
+            <h3>1. Content-Focused Experiences</h3>
+            <p>Recent trends like minimalism and flat design focus on one thing: Content. This trend will continue to dominate the industry as users demand cleaner interfaces.</p>
+            
+            <br><br><br><br><br>
+            <p>Scroll down to see the sticky menu in action...</p>
+        </main>
+
+        <aside>
+            <h2>Purchases</h2>
+            <table class="cart-table">
+                <tr>
+                    <td>0 items</td>
+                    <td>Cart sub-total: $0</td>
+                </tr>
+                <tr>
+                    <td colspan="2"><button class="checkout-btn">Go to Checkout</button></td>
+                </tr>
+            </table>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Daniel Ramos</p>
+    </footer>
+
+</body>
+</html>
